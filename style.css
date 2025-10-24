@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', 'Segoe UI', -apple-system, sans-serif;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 100%);
+    color: #e5e5e7;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.hero {
+    text-align: center;
+    padding: 4rem 0 6rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.title {
+    font-family: 'Orbitron', monospace;
+    font-size: 3.5rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    margin-bottom: 1rem;
+    background: linear-gradient(135deg, #ffffff 0%, #a0a0a0 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: #8e8e93;
+    font-weight: 400;
+    letter-spacing: 0.02em;
+}
+
+.content {
+    padding: 3rem 0;
+}
+
+.question-block {
+    margin-bottom: 4rem;
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+    transition: all 0.2s ease;
+}
+
+.question-block:hover {
+    border-color: rgba(255, 255, 255, 0.15);
+    transform: translateY(-2px);
+}
+
+.question {
+    font-family: 'Orbitron', monospace;
+    font-size: 1.4rem;
+    font-weight: 400;
+    color: #f2f2f7;
+    margin-bottom: 1.5rem;
+    line-height: 1.4;
+    letter-spacing: 0.02em;
+}
+
+.answer {
+    font-size: 1.1rem;
+    color: #a1a1aa;
+    font-weight: 300;
+    line-height: 1.7;
+}
+
+.content-image {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    margin: 3rem auto;
+    display: block;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.2s ease;
+    filter: grayscale(30%) brightness(0.85);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.content-image:hover {
+    transform: translateY(-2px) scale(1.01);
+    border-color: rgba(255, 255, 255, 0.25);
+    filter: grayscale(0%) brightness(1);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+
+
+@media (max-width: 768px) {
+    .container {
+        padding: 1rem;
+    }
+    
+    .title {
+        font-size: 2.5rem;
+    }
+    
+    .question-block {
+        padding: 1.5rem;
+        margin-bottom: 2rem;
+    }
+    
+    .question {
+        font-size: 1.2rem;
+    }
+    
+    .image-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+}
